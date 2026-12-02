@@ -1,3 +1,5 @@
+**Moved:** this repo now lives at `harness-community/jenkins-shared-library-examples <https://github.com/harness-community/jenkins-shared-library-examples>`_. The Harness SE Jenkins Migrator Instruqt workshop now uses that copy, so it no longer depends on this one.
+
 Jenkins Shared Library Test
 ======
 
